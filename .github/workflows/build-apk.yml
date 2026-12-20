@@ -22,9 +22,9 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-     
+      
       - name: Prepare web files & Build APK
-        run: 
+        run: |
           mkdir -p www assets
           cp index.html three.min.js www/
           cp icon.png assets/icon.png
